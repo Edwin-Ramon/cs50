@@ -2,7 +2,7 @@
 
 This repository contains my solutions and projects completed while following Harvard University's CS50x course.
 
-The goal is to build a strong Computer Science foundation as part of my Data Science & Data Analytics Roadmap.
+The goal is to build a strong Computer Science foundation as part of my Software Engineering Roadmap.
 
 ## Progress
 
